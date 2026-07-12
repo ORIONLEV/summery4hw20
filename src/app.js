@@ -127,7 +127,7 @@ if(!instance) {
 
  function closeModal(e) {
 
-        if(e.key === "Esc") {
+        if(e.key === "Escape") {
         instance.close()
         instance = null
     }
