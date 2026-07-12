@@ -18,9 +18,9 @@ var t={};t=(function t(n,o,r){function i(s,c){if(!o[s]){if(!n[s]){var l=void 0;i
       ${a}
     </p>
   </div>
-</li>`).join("");s.insertAdjacentHTML("beforeend",n)}a.addEventListener("submit",async t=>{t.preventDefault(),o=t.currentTarget.elements.query.value;let n=await i(o,r);await c(n.hits)});let l=document.querySelector(".elements");function u(t){"Esc"===t.key&&(n.close(),n=null)}new IntersectionObserver(t=>{t.forEach(async t=>{if(e.isIntersecting&&""!==o){r+=1;let t=await i(o,r);await c(t.hits)}})},{rootMargin:"200px"}).observe(l),s.addEventListener("click",o=>{if("IMG"!==o.target.nodeName)return;let r=o.target.dataset.src;(n=t.create(`
+</li>`).join("");s.insertAdjacentHTML("beforeend",n)}a.addEventListener("submit",async t=>{t.preventDefault(),o=t.currentTarget.elements.query.value;let n=await i(o,r);await c(n.hits)});let l=document.querySelector(".elements");function u(t){"Escape"===t.key&&(n.close(),n=null)}new IntersectionObserver(t=>{t.forEach(async t=>{if(e.isIntersecting&&""!==o){r+=1;let t=await i(o,r);await c(t.hits)}})},{rootMargin:"200px"}).observe(l),s.addEventListener("click",o=>{if("IMG"!==o.target.nodeName)return;let r=o.target.dataset.src;(n=t.create(`
     <div class="modal">
         <img src="${r}" alt="#"/>
     </div>
 `)).show(),n&&window.addEventListener("keydown",u)}),n||window.removeEventListener("keydown",t=>u(t));
-//# sourceMappingURL=summery4hw20.1dfe41a5.js.map
+//# sourceMappingURL=summery4hw20.39049121.js.map
